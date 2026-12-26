@@ -5,7 +5,7 @@ TradeOff takes your real trades and replays the same time period to show what wo
 ## Problem
 
 Every investor wonders how they would've performed over the year if they chose differently on a singular stock pick. 
-Changing one past trade also changes the cash and shares available for later trades, which makes the effect hard to work out by hand. Each trade compounds, resulting in a 
+Changing one past trade also changes the cash and shares available for later trades, which makes the effect hard to work out by hand. Each trade compounds, resulting in an exponential number of computations needed to track performance
 
 ## Objective
 
@@ -39,6 +39,7 @@ Scope: US-listed stocks and ETFs clear counterfactual scenario tracking with cap
 ### Interface
 
 - [ ] **Timeline replay and review:** Play the portfolio through time, show the scenarios branching at each decision, and end with a summary of the decisions that helped, hurt, or made little difference.
+- [ ] **3D layered UI:** First of its kind that layers different counterfactual scenarios 🌠
 
 ## Future Releases
 
